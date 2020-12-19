@@ -153,7 +153,7 @@ NOTE: Please do not stake until the hardfork height of block 106,750. Leave this
 
 Let’s get your service node registered! Grab your address from the wallet you would like to be rewarded.
 
-Run `~/bin/italod prepare_sn`
+Run `~/bin/italod prepare_registration`
 
 Follow the prompted information and when you are finished you will be outputted a command shown here `register_service_node ...`
 
