@@ -149,7 +149,6 @@ Alternatively you can ask the daemon to report its sync status using the followi
 `~/bin/italod status`
 
 ## Service Node Registration
-NOTE: Please do not stake until the hardfork height of block 106,750. Leave this section until then!
 
 Let’s get your service node registered! Grab your address from the wallet you would like to be rewarded.
 
