@@ -1,3 +1,7 @@
+## We have a automated Script That will install everything for you, it works only from `Ubuntu 18.04+`
+
+* Check https://github.com/italocoin-project/service-node-quick-start
+
 Hey everyone, this is a quick tutorial on how to setup an Italo Service Node. We will try to make this as simple and easy to understand as possible. If you have any additional questions after this article, let us know so we can improve upon it, thanks!
 
 Tutorial adapted from https://lokidocs.com/ServiceNodes/SNFullGuide/
